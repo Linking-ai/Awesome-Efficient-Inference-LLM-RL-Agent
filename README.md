@@ -270,6 +270,7 @@ Algorithm-level methods modify *what* and *how much* the model computes per toke
 | **Cost-Efficient Serving of LLM Agents via Test-Time Plan Caching** | 2025 | ES-FoMo | [Link](https://openreview.net/forum?id=LEl6eu1g1T) |
 | **Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks (MemAct)** | 2025 | arXiv | [Link](https://arxiv.org/abs/2510.12635) |
 | **CATS: Category-Aware Token-level Steering for Training-Free Redundancy Reduction in Large Reasoning Models** | 2026 | AAAI | — |
+| **Interleaved Reasoning for Large Language Models via Reinforcement Learning** | 2025 | NeurIPS MTI-LLM | [Link](https://arxiv.org/abs/2505.19640) |
 
 ---
 
