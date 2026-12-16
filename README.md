@@ -290,6 +290,7 @@ Algorithm-level methods modify *what* and *how much* the model computes per toke
 | **SpecEE: Accelerating Large Language Model Inference with Speculative Early Exiting** | 2025 | ISCA | [Link](https://arxiv.org/abs/2504.08850) |
 | **AdaSkip: Adaptive Sublayer Skipping for Accelerating Long-Context LLM Inference** | 2025 | AAAI | [Link](https://arxiv.org/abs/2501.02336) |
 | **DEL: Context-Aware Dynamic Exit Layer for Efficient Self-Speculative Decoding** | 2025 | COLM | [Link](https://arxiv.org/abs/2504.05598) |
+| **Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals** | 2025 | NeurIPS | [Link](https://arxiv.org/abs/2502.01025) |
 
 #### RL / Agentic Era
 
